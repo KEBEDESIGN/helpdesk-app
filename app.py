@@ -5,7 +5,7 @@ from flask import Flask, jsonify, redirect, render_template_string, request, url
 import psycopg2
 import psycopg2.extras
 
-APP_VERSION = "v1"
+APP_VERSION = "v2"
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", "dev-only")
